@@ -1,0 +1,13 @@
+body {
+    background-color: rgb(186, 247, 226);
+}
+
+.mt-5 {
+    max-width: 960px;
+    width: 100%;
+}
+
+.mt-5 input {
+    width: 100%;
+    background-color: aquamarine;
+}
